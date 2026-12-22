@@ -1,5 +1,3 @@
-# Day 13 – LeetCode Practice
+# Day 13 – LeetCode 525: Contiguous Array
 
-This folder contains:
-1. LeetCode Solved
-2. Notes
+This folder contains workout notes for LeetCode 525 (Contiguous Array).
